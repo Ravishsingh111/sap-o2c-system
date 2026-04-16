@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Documentation</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 20mm 18mm 18mm 18mm;
+    }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      font-size: 12pt;
+      line-height: 1.55;
+      color: #111;
+      background: #fff;
+    }
+    .page {
+      max-width: 210mm;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 15pt;
+      text-align: center;
+      margin: 0 0 16px;
+    }
+    h2 {
+      font-size: 14pt;
+      margin: 18px 0 8px;
+    }
+    p {
+      text-align: justify;
+      margin: 0 0 10px;
+    }
+    ul {
+      margin: 6px 0 10px 20px;
+    }
+    li {
+      margin-bottom: 4px;
+    }
+    .title {
+      min-height: 250px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+    }
+    .meta p {
+      text-align: center;
+      margin: 6px 0;
+    }
+    .line {
+      border-top: 1px solid #333;
+      margin: 18px 0;
+    }
+    .note {
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <section class="title">
+      <h1>Order-to-Cash (O2C) End-to-End Sales Cycle Implementation Using SAP SD for a Fictitious Trading Company</h1>
+      <div class="meta">
+        <p><strong>Name:</strong> Ravish Singh</p>
+        <p><strong>Roll Number:</strong> 2328111</p>
+        <p><strong>Batch/Program:</strong> B.TECH CS&SE</p>
+        <p><strong>Company:</strong> KIIT Trading Pvt. Ltd.</p>
+      </div>
+    </section>
+
+    <div class="line"></div>
+
+    <h2>1. Problem Statement</h2>
+    <p>
+      Manual sales processing is slow, disconnected, and error-prone. SAP SD improves this by integrating order entry, delivery, billing, and accounting into one business flow. This project demonstrates the complete Order-to-Cash cycle for KIIT Trading Pvt. Ltd. and supports it with a multi-page enterprise-style working system.
+    </p>
+
+    <h2>2. Company Setup</h2>
+    <ul>
+      <li>Company Code: KTPL</li>
+      <li>Sales Organization: 1000</li>
+      <li>Distribution Channel: 10</li>
+      <li>Division: 00</li>
+      <li>Plant: KP01</li>
+      <li>Storage Location: SL01</li>
+      <li>Currency: INR</li>
+      <li>Country: India</li>
+    </ul>
+
+    <h2>3. Solution and Features</h2>
+    <ul>
+      <li>Enterprise Structure setup using OX02, OVX5, OVX3</li>
+      <li>Customer creation in XD01</li>
+      <li>Material creation in MM01</li>
+      <li>Pricing in VK11</li>
+      <li>Sales Order processing in VA01</li>
+      <li>Delivery in VL01N</li>
+      <li>Billing in VF01</li>
+      <li>Payment posting and clearing in F-28, F-32, FBL5N</li>
+      <li>Multi-page SAP-style working system for demonstration</li>
+    </ul>
+
+    <h2>4. Screenshots</h2>
+    <p>
+      Include SAP screenshots and working system screenshots for each important transaction and page.
+    </p>
+
+    <h2>5. Tech Stack</h2>
+    <ul>
+      <li>SAP SD concepts</li>
+      <li>SAP FI integration concepts</li>
+      <li>Node.js</li>
+      <li>HTML, CSS, JavaScript</li>
+    </ul>
+
+    <h2>6. Unique Points</h2>
+    <ul>
+      <li>Complete end-to-end O2C demonstration</li>
+      <li>Integration of SD and FI process flow</li>
+      <li>Professional multi-page presentation system</li>
+    </ul>
+
+    <h2>7. Future Improvements</h2>
+    <ul>
+      <li>Database and backend integration</li>
+      <li>Authentication and roles</li>
+      <li>Advanced reporting and invoice output</li>
+    </ul>
+
+    <h2>8. Conclusion</h2>
+    <p>
+      The project successfully demonstrates the SAP SD O2C process and presents it through a structured working system suitable for final capstone submission.
+    </p>
+
+    <p class="note">
+      Export this file as A4 PDF with page numbers in the print dialog if available.
+    </p>
+  </div>
+</body>
+</html>

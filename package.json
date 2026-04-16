@@ -1,0 +1,11 @@
+{
+  "name": "sap-o2c-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-contained Order-to-Cash demo system for an SAP SD project submission",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/o2c-logic.test.js"
+  }
+}

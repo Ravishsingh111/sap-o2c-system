@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Billing | KIIT Trading</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-page="billing">
+  <div class="app-shell">
+    <header class="shell-bar">
+      <div class="shell-brand">
+        <div class="sap-mark">SAP</div>
+        <div>
+          <div class="shell-title">Sales and Distribution</div>
+          <div class="shell-subtitle">Billing Processing</div>
+        </div>
+      </div>
+      <div class="shell-actions">
+        <button id="seedDataBtn" class="btn btn-emphasis">Load Demo Data</button>
+        <button id="resetDataBtn" class="btn btn-shell">Reset</button>
+        <button id="printReportBtn" class="btn btn-shell">Print</button>
+        <div class="user-chip">KTPL Billing</div>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside class="side-nav">
+        <div class="side-group">
+          <div class="side-heading">Navigation</div>
+          <a class="side-link" href="./index.html">Overview</a>
+          <a class="side-link" href="./enterprise.html">Enterprise Structure</a>
+          <a class="side-link" href="./master-data.html">Master Data</a>
+          <a class="side-link" href="./sales.html">Sales Orders</a>
+          <a class="side-link" href="./delivery.html">Delivery</a>
+          <a class="side-link active" href="./billing.html">Billing</a>
+          <a class="side-link" href="./accounting.html">Accounting</a>
+        </div>
+      </aside>
+
+      <main class="content-area">
+        <section class="object-page">
+          <div class="object-header">
+            <div>
+              <div class="breadcrumb">Home / SAP SD / Billing</div>
+              <h1>Billing Document Creation</h1>
+              <p class="object-subtitle">
+                Convert delivered orders into invoices and monitor billed business value.
+              </p>
+            </div>
+            <div class="header-status">
+              <div class="status-card">
+                <span class="status-label">Primary T-Codes</span>
+                <strong>VF01 / VF03</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="split-layout">
+            <section class="sap-section">
+              <div class="sap-section-head">
+                <div>
+                  <div class="section-kicker">Ready for Invoicing</div>
+                  <h2>Billing Queue</h2>
+                </div>
+              </div>
+              <div id="billingQueue" class="worklist"></div>
+            </section>
+
+            <section class="sap-section">
+              <div class="sap-section-head">
+                <div>
+                  <div class="section-kicker">Posted</div>
+                  <h2>Billing Register</h2>
+                </div>
+              </div>
+              <div id="billingLog" class="worklist"></div>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <template id="inputTemplate">
+    <label class="field">
+      <span class="field-label"></span>
+      <input class="field-input" />
+    </label>
+  </template>
+
+  <script src="./o2c-logic.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

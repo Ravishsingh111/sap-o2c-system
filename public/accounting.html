@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accounting | KIIT Trading</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-page="accounting">
+  <div class="app-shell">
+    <header class="shell-bar">
+      <div class="shell-brand">
+        <div class="sap-mark">SAP</div>
+        <div>
+          <div class="shell-title">Financial Accounting Integration</div>
+          <div class="shell-subtitle">Receivables and Clearing</div>
+        </div>
+      </div>
+      <div class="shell-actions">
+        <button id="seedDataBtn" class="btn btn-emphasis">Load Demo Data</button>
+        <button id="resetDataBtn" class="btn btn-shell">Reset</button>
+        <button id="printReportBtn" class="btn btn-shell">Print</button>
+        <div class="user-chip">KTPL AR Specialist</div>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside class="side-nav">
+        <div class="side-group">
+          <div class="side-heading">Navigation</div>
+          <a class="side-link" href="./index.html">Overview</a>
+          <a class="side-link" href="./enterprise.html">Enterprise Structure</a>
+          <a class="side-link" href="./master-data.html">Master Data</a>
+          <a class="side-link" href="./sales.html">Sales Orders</a>
+          <a class="side-link" href="./delivery.html">Delivery</a>
+          <a class="side-link" href="./billing.html">Billing</a>
+          <a class="side-link active" href="./accounting.html">Accounting</a>
+        </div>
+      </aside>
+
+      <main class="content-area">
+        <section class="object-page">
+          <div class="object-header">
+            <div>
+              <div class="breadcrumb">Home / FI-AR / Accounting</div>
+              <h1>Customer Receivables and Clearing</h1>
+              <p class="object-subtitle">
+                Post incoming payments, clear open items, and monitor customer account status for completed O2C cycles.
+              </p>
+            </div>
+            <div class="header-status">
+              <div class="status-card">
+                <span class="status-label">Primary T-Codes</span>
+                <strong>F-28 / F-32 / FBL5N</strong>
+              </div>
+            </div>
+          </div>
+
+          <section class="sap-section">
+            <div class="sap-section-head">
+              <div>
+                <div class="section-kicker">Receivables Overview</div>
+                <h2>Account Snapshot</h2>
+              </div>
+            </div>
+            <div id="accountingSnapshot" class="tile-grid"></div>
+          </section>
+
+          <div class="split-layout">
+            <section class="sap-section">
+              <div class="sap-section-head">
+                <div>
+                  <div class="section-kicker">Open Items</div>
+                  <h2>Payment Queue</h2>
+                </div>
+              </div>
+              <div id="accountingQueue" class="worklist"></div>
+            </section>
+
+            <section class="sap-section">
+              <div class="sap-section-head">
+                <div>
+                  <div class="section-kicker">Cleared Items</div>
+                  <h2>Customer Line Items</h2>
+                </div>
+              </div>
+              <div id="accountingLog" class="worklist"></div>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <template id="inputTemplate">
+    <label class="field">
+      <span class="field-label"></span>
+      <input class="field-input" />
+    </label>
+  </template>
+
+  <script src="./o2c-logic.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

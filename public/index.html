@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O2C Overview | KIIT Trading</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-page="overview">
+  <div class="app-shell">
+    <header class="shell-bar">
+      <div class="shell-brand">
+        <div class="sap-mark">SAP</div>
+        <div>
+          <div class="shell-title">Sales and Distribution</div>
+          <div class="shell-subtitle">Order-to-Cash Process Workspace</div>
+        </div>
+      </div>
+      <div class="shell-actions">
+        <button id="seedDataBtn" class="btn btn-emphasis">Load Demo Data</button>
+        <button id="resetDataBtn" class="btn btn-shell">Reset</button>
+        <button id="printReportBtn" class="btn btn-shell">Print</button>
+        <div class="user-chip">KTPL SD Analyst</div>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside class="side-nav">
+        <div class="side-group">
+          <div class="side-heading">Navigation</div>
+          <a class="side-link active" href="./index.html">Overview</a>
+          <a class="side-link" href="./enterprise.html">Enterprise Structure</a>
+          <a class="side-link" href="./master-data.html">Master Data</a>
+          <a class="side-link" href="./sales.html">Sales Orders</a>
+          <a class="side-link" href="./delivery.html">Delivery</a>
+          <a class="side-link" href="./billing.html">Billing</a>
+          <a class="side-link" href="./accounting.html">Accounting</a>
+        </div>
+        <div class="side-group">
+          <div class="side-heading">Transaction Codes</div>
+          <div class="tcode-list">
+            <span>OX02</span>
+            <span>OVX5</span>
+            <span>OVX3</span>
+            <span>XD01</span>
+            <span>MM01</span>
+            <span>VK11</span>
+            <span>VA01</span>
+            <span>VL01N</span>
+            <span>VF01</span>
+            <span>F-28</span>
+            <span>F-32</span>
+            <span>FBL5N</span>
+          </div>
+        </div>
+      </aside>
+
+      <main class="content-area">
+        <section class="object-page">
+          <div class="object-header">
+            <div>
+              <div class="breadcrumb">Home / SAP SD / Overview</div>
+              <h1 class="js-company-name">KIIT Trading Pvt. Ltd.</h1>
+              <p class="object-subtitle">
+                Multi-page O2C operating cockpit with SD process monitoring, document flow visibility,
+                and cross-functional integration from sales order to FI clearing.
+              </p>
+            </div>
+            <div class="header-status">
+              <div class="status-card">
+                <span class="status-label">Scenario</span>
+                <strong>Order-to-Cash</strong>
+              </div>
+              <div class="status-card">
+                <span class="status-label">Landscape</span>
+                <strong>SD + FI Integrated</strong>
+              </div>
+              <div class="status-card">
+                <span class="status-label">Company Code</span>
+                <strong class="js-company-code">KTPL</strong>
+              </div>
+            </div>
+          </div>
+
+          <section class="sap-section">
+            <div class="sap-section-head">
+              <div>
+                <div class="section-kicker">Overview Page</div>
+                <h2>Process KPIs</h2>
+              </div>
+              <p class="section-note">Live O2C status across order, delivery, billing, and payment.</p>
+            </div>
+            <div id="kpiGrid" class="kpi-grid"></div>
+          </section>
+
+          <div class="split-layout split-wide">
+            <section class="sap-section">
+              <div class="sap-section-head">
+                <div>
+                  <div class="section-kicker">Business Context</div>
+                  <h2>Organizational Snapshot</h2>
+                </div>
+              </div>
+              <div id="orgSnapshot" class="tile-grid"></div>
+            </section>
+
+            <section class="sap-section">
+              <div class="sap-section-head">
+                <div>
+                  <div class="section-kicker">Process Flow</div>
+                  <h2>Document Lifecycle</h2>
+                </div>
+              </div>
+              <div id="documentFlow" class="flow-list"></div>
+            </section>
+          </div>
+
+          <div class="report-grid">
+            <section class="sap-section">
+              <div class="sap-section-head">
+                <div>
+                  <div class="section-kicker">Recent Logs</div>
+                  <h2>Activity Feed</h2>
+                </div>
+              </div>
+              <div id="activityFeed" class="activity-feed"></div>
+            </section>
+
+            <section class="sap-section">
+              <div class="sap-section-head">
+                <div>
+                  <div class="section-kicker">Submission Summary</div>
+                  <h2>Project Report Snapshot</h2>
+                </div>
+              </div>
+              <article id="reportCard" class="report-card"></article>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <template id="inputTemplate">
+    <label class="field">
+      <span class="field-label"></span>
+      <input class="field-input" />
+    </label>
+  </template>
+
+  <script src="./o2c-logic.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enterprise Structure | KIIT Trading</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-page="enterprise">
+  <div class="app-shell">
+    <header class="shell-bar">
+      <div class="shell-brand">
+        <div class="sap-mark">SAP</div>
+        <div>
+          <div class="shell-title">Sales and Distribution</div>
+          <div class="shell-subtitle">Enterprise Structure Configuration</div>
+        </div>
+      </div>
+      <div class="shell-actions">
+        <button id="seedDataBtn" class="btn btn-emphasis">Load Demo Data</button>
+        <button id="resetDataBtn" class="btn btn-shell">Reset</button>
+        <button id="printReportBtn" class="btn btn-shell">Print</button>
+        <div class="user-chip">KTPL Config User</div>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside class="side-nav">
+        <div class="side-group">
+          <div class="side-heading">Navigation</div>
+          <a class="side-link" href="./index.html">Overview</a>
+          <a class="side-link active" href="./enterprise.html">Enterprise Structure</a>
+          <a class="side-link" href="./master-data.html">Master Data</a>
+          <a class="side-link" href="./sales.html">Sales Orders</a>
+          <a class="side-link" href="./delivery.html">Delivery</a>
+          <a class="side-link" href="./billing.html">Billing</a>
+          <a class="side-link" href="./accounting.html">Accounting</a>
+        </div>
+      </aside>
+
+      <main class="content-area">
+        <section class="object-page">
+          <div class="object-header">
+            <div>
+              <div class="breadcrumb">Home / SAP SD / Enterprise Structure</div>
+              <h1>Enterprise Structure Setup</h1>
+              <p class="object-subtitle">
+                Maintain company code, sales organization, distribution channel, division, plant,
+                and storage location used in the O2C process.
+              </p>
+            </div>
+            <div class="header-status">
+              <div class="status-card">
+                <span class="status-label">Primary T-Codes</span>
+                <strong>OX02 / OVX5 / OVX3</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="split-layout">
+            <section class="sap-section">
+              <div class="sap-section-head">
+                <div>
+                  <div class="section-kicker">Configuration</div>
+                  <h2>Company and Sales Area</h2>
+                </div>
+              </div>
+              <form id="companyForm" class="form-grid"></form>
+            </section>
+
+            <section class="sap-section">
+              <div class="sap-section-head">
+                <div>
+                  <div class="section-kicker">Assignments</div>
+                  <h2>Organizational Mapping</h2>
+                </div>
+              </div>
+              <div id="assignmentCards" class="tile-grid"></div>
+            </section>
+          </div>
+
+          <section class="sap-section">
+            <div class="sap-section-head">
+              <div>
+                <div class="section-kicker">Reference</div>
+                <h2>Configuration Summary</h2>
+              </div>
+            </div>
+            <div id="orgSummaryTable" class="table-shell"></div>
+          </section>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <template id="inputTemplate">
+    <label class="field">
+      <span class="field-label"></span>
+      <input class="field-input" />
+    </label>
+  </template>
+
+  <script src="./o2c-logic.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

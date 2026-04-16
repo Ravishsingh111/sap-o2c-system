@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sales Orders | KIIT Trading</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-page="sales">
+  <div class="app-shell">
+    <header class="shell-bar">
+      <div class="shell-brand">
+        <div class="sap-mark">SAP</div>
+        <div>
+          <div class="shell-title">Sales and Distribution</div>
+          <div class="shell-subtitle">Sales Order Processing</div>
+        </div>
+      </div>
+      <div class="shell-actions">
+        <button id="seedDataBtn" class="btn btn-emphasis">Load Demo Data</button>
+        <button id="resetDataBtn" class="btn btn-shell">Reset</button>
+        <button id="printReportBtn" class="btn btn-shell">Print</button>
+        <div class="user-chip">KTPL Sales Desk</div>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside class="side-nav">
+        <div class="side-group">
+          <div class="side-heading">Navigation</div>
+          <a class="side-link" href="./index.html">Overview</a>
+          <a class="side-link" href="./enterprise.html">Enterprise Structure</a>
+          <a class="side-link" href="./master-data.html">Master Data</a>
+          <a class="side-link active" href="./sales.html">Sales Orders</a>
+          <a class="side-link" href="./delivery.html">Delivery</a>
+          <a class="side-link" href="./billing.html">Billing</a>
+          <a class="side-link" href="./accounting.html">Accounting</a>
+        </div>
+      </aside>
+
+      <main class="content-area">
+        <section class="object-page">
+          <div class="object-header">
+            <div>
+              <div class="breadcrumb">Home / SAP SD / Sales Orders</div>
+              <h1>Sales Document Processing</h1>
+              <p class="object-subtitle">
+                Create and review standard sales orders using the configured customer, material, and pricing data.
+              </p>
+            </div>
+            <div class="header-status">
+              <div class="status-card">
+                <span class="status-label">Primary T-Codes</span>
+                <strong>VA01 / VA03</strong>
+              </div>
+            </div>
+          </div>
+
+          <section class="sap-section">
+            <div class="sap-section-head">
+              <div>
+                <div class="section-kicker">Create</div>
+                <h2>Standard Order Entry</h2>
+              </div>
+              <div class="pill-row">
+                <span class="info-pill">Order Type OR</span>
+                <span class="info-pill">Sales Area Active</span>
+              </div>
+            </div>
+            <form id="salesOrderForm" class="form-grid compact"></form>
+          </section>
+
+          <div class="split-layout split-wide">
+            <section class="sap-section">
+              <div class="sap-section-head">
+                <div>
+                  <div class="section-kicker">Worklist</div>
+                  <h2>Sales Order List</h2>
+                </div>
+              </div>
+              <div id="salesOrderTable" class="table-shell data-table"></div>
+            </section>
+
+            <section class="sap-section">
+              <div class="sap-section-head">
+                <div>
+                  <div class="section-kicker">Pipeline</div>
+                  <h2>Order Status Overview</h2>
+                </div>
+              </div>
+              <div id="salesPipeline" class="tile-grid"></div>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <template id="inputTemplate">
+    <label class="field">
+      <span class="field-label"></span>
+      <input class="field-input" />
+    </label>
+  </template>
+
+  <script src="./o2c-logic.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

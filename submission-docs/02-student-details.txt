@@ -1,0 +1,7 @@
+Student Name: Ravish singh
+Roll Number: 2328111
+Batch/Program: csse
+Submission Date: 17/04/2026
+Project Title: Order-to-Cash (O2C) End-to-End Sales Cycle Implementation Using SAP SD for a Fictitious Trading Company
+Company Name: KIIT Trading Pvt. Ltd.
+
